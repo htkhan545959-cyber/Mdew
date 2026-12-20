@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix mdew",
+  "description": "সকল ধরনের স্টেইনলেস স্টিল (SS) পাইপ, শিট, রড, রেলিং, ফিটিংস ও এক্সেসরিজ ক্যাটালগ, ওজন ক্যালকুলেটর এবং কোটেশন অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">mdew</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_catalog">ক্যাটালগ</string>
+    <string name="nav_gallery">গ্যালারি</string>
+    <string name="nav_calculator">হিসাব</string>
+    <string name="nav_quote">তালিকা</string>
+
+    <!-- Common -->
+    <string name="search_hint">পাইপ, শিট, রড, 304 বা সাইজ খুঁজুন…</string>
+    <string name="all_grades">সব গ্রেড</string>
+    <string name="all_categories">সব মাল</string>
+    <string name="in_stock">স্টকে আছে</string>
+    <string name="low_stock">সীমিত স্টক</string>
+    <string name="add_to_quote">তালিকায় যোগ</string>
+    <string name="added_to_quote">তালিকায় যোগ হয়েছে</string>
+    <string name="calculate_weight">ওজন হিসাব</string>
+    <string name="favorites_only">পছন্দের তালিকা</string>
+    <string name="custom_item">কাস্টম মাল</string>
+    <string name="add_custom_item">নতুন মাল যোগ</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="delete">মুছুন</string>
+    <string name="share_quote">কোটেশন শেয়ার</string>
+    <string name="clear_all">সব মুছুন</string>
+    <string name="qty">পরিমাণ</string>
+    <string name="taka_symbol">৳</string>
+    <string name="kg_unit">কেজি</string>
+
+    <!-- Home -->
+    <string name="brand_tagline">সকল ধরনের এস এস মাল • এক ঠিকানায়</string>
+    <string name="hero_badge">SS 201 • 304 • 316</string>
+    <string name="hero_title">মানসম্মত স্টেইনলেস স্টিলের\nসম্পূর্ণ সংগ্রহ</string>
+    <string name="hero_subtitle">পাইপ, শিট, রড, রেলিং, ফিটিংস ও কিচেন এক্সেসরিজ — সাথে লাইভ ওজন ও দাম ক্যালকুলেটর।</string>
+    <string name="hero_cta_calc">ওজন ক্যালকুলেটর</string>
+    <string name="hero_cta_catalog">সব মাল দেখুন</string>
+    <string name="section_categories">মালের ধরন</string>
+    <string name="section_popular">জনপ্রিয় এস এস মাল</string>
+    <string name="section_grade_guide">গ্রেড অনুযায়ী বাছাই</string>
+    <string name="stat_items">মালের আইটেম</string>
+    <string name="stat_categories">ক্যাটাগরি</string>
+    <string name="stat_grades">SS গ্রেড</string>
+
+    <!-- Categories -->
+    <string name="cat_pipes">পাইপ</string>
+    <string name="cat_sheets">শিট ও প্লেট</string>
+    <string name="cat_rods">রড ও ফ্ল্যাট বার</string>
+    <string name="cat_railings">রেলিং ও গেট</string>
+    <string name="cat_fittings">ফিটিংস ও জয়েন্ট</string>
+    <string name="cat_accessories">এক্সেসরিজ ও সিঙ্ক</string>
+
+    <!-- Calculator -->
+    <string name="calc_title">এস এস ওজন ক্যালকুলেটর</string>
+    <string name="calc_subtitle">সাইজ ও থিকনেস দিয়ে নির্ভুল ওজন ও আনুমানিক দাম জানুন</string>
+    <string name="calc_type_round">রাউন্ড পাইপ</string>
+    <string name="calc_type_square">স্কয়ার পাইপ</string>
+    <string name="calc_type_sheet">শিট / প্লেট</string>
+    <string name="calc_type_rod">সলিড রড</string>
+    <string name="calc_result_title">হিসাবের ফলাফল</string>
+    <string name="calc_unit_weight">প্রতি পিসের ওজন</string>
+    <string name="calc_total_weight">মোট ওজন</string>
+    <string name="calc_est_price">আনুমানিক মোট দাম</string>
+    <string name="calc_add_to_quote">এই হিসাব তালিকায় যোগ করুন</string>
+
+    <!-- Quote / Cart -->
+    <string name="quote_title">মালের তালিকা ও কোটেশন</string>
+    <string name="quote_empty_title">আপনার তালিকা খালি আছে</string>
+    <string name="quote_empty_desc">ক্যাটালগ থেকে প্রয়োজনীয় এস এস পাইপ, শিট, রড বা ফিটিংস তালিকায় যোগ করে সহজেই হিসাব ও শেয়ার করুন।</string>
+    <string name="quote_summary_items">মোট আইটেম</string>
+    <string name="quote_summary_weight">আনুমানিক মোট ওজন</string>
+    <string name="quote_summary_total">আনুমানিক সর্বমোট</string>
+    <string name="quote_note">দ্রষ্টব্য: বাজারদর অনুযায়ী আসল দাম সামান্য কম-বেশি হতে পারে।</string>
+
+    <!-- Accessibility -->
+    <string name="cd_search">খুঁজুন</string>
+    <string name="cd_clear_search">খোঁজা মুছুন</string>
+    <string name="cd_favorite">পছন্দে যোগ বা বাদ দিন</string>
+    <string name="cd_add_cart">তালিকায় যোগ করুন</string>
+    <string name="cd_remove_item">আইটেম মুছুন</string>
+    <string name="cd_increase_qty">পরিমাণ বাড়ান</string>
+    <string name="cd_decrease_qty">পরিমাণ কমান</string>
+    <string name="cd_product_image">এস এস পণ্যের ছবি</string>
+    <string name="cd_hero_banner">স্টেইনলেস স্টিলের গুদাম ব্যানার</string>
+    <string name="cd_add_custom">নতুন এস এস মাল যোগ করুন</string>
+</resources>
